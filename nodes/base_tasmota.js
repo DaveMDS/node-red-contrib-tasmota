@@ -172,7 +172,7 @@ class BaseTasmotaNode {
   }
 
   onNodeInput (msg) {
-    // Subclasses can override to receive input messagges from NodeRed
+    // Subclasses can override to receive input messages from NodeRed
   }
 
   setNodeStatus (fill, text, shape) {

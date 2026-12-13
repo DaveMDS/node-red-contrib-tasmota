@@ -102,7 +102,7 @@ module.exports = function (RED) {
           }
         })
 
-        // MQTT.js has received a messagge (dispatch to matching subscribers only)
+        // MQTT.js has received a message (dispatch to matching subscribers only)
         this.client.on('message', (mtopic, mpayload, mpacket) => {
           for (const subscribedTopic in this.subscriptions) {
             if (Object.prototype.hasOwnProperty.call(this.subscriptions, subscribedTopic)) {
