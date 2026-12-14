@@ -61,7 +61,7 @@ Example:
 
 ### Tasmota Switch node
 
-Lets you control your tasmota switch, and of course give you messagges on state changes.
+Lets you control your tasmota switch, and of course give you messages on state changes.
 The value is also requested on startup, so the state should always be accurate.
 
 Support up to 8 channals devices, the node can be configured to send all the
@@ -75,8 +75,8 @@ or can be configured to have N outputs (one for each channel).
 
 ### Tasmota Sensor node
 
-This node listen for telemetry from the tasmota device and fire a messagge with
-the JSON data received. On any input messagge fresh data is requested.
+This node listen for telemetry from the tasmota device and fire a message with
+the JSON data received. On any input message fresh data is requested.
 
 Outputs can be freely configured to extract only the data you are intrested in,
 you can configure as many output as you like, giving a JSONata expression for
@@ -113,7 +113,7 @@ and setup the tasmota device to suite your needs.
 
 
 ### Tasmota Light node
-Lets you control your tasmota light bulb/controller, and of course give you messagges on state changes.
+Lets you control your tasmota light bulb/controller, and of course give you messages on state changes.
 The value is also requested on startup, so the output state is always accurate and full of all the available light info.
 
 ![Light Flow1](media/light1.png?raw=true)
@@ -193,7 +193,7 @@ using one of following syntaxes:
 `CMD` can be any valid tasmota command and `param` is specific for each command. Refer to the official 
 Tasmota [documentation](https://tasmota.github.io/docs/Commands/) for the full commands reference.
 
-Note that the object format does not guarantee the order of delivered messagges,
+Note that the object format does not guarantee the order of delivered messages,
 thus if commands order is important you must use the list format.
 
 
